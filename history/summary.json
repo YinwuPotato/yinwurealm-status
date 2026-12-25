@@ -4,17 +4,17 @@
     "url": "https://www.yinwurealm.org/",
     "icon": "https://yinwupotato.github.io/yinwurealm-status/yinwurealm-icon.png",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.91%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.86%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "99.91%",
-    "time": 1441,
-    "timeDay": 824,
-    "timeWeek": 819,
-    "timeMonth": 1530,
-    "timeYear": 1441,
+    "time": 1437,
+    "timeDay": 738,
+    "timeWeek": 798,
+    "timeMonth": 1097,
+    "timeYear": 1437,
     "dailyMinutesDown": {
       "2026-10-13": 1,
       "2026-10-16": 8,
@@ -26,7 +26,8 @@
       "2026-12-01": 14,
       "2026-12-02": 33,
       "2026-12-09": 5,
-      "2026-12-23": 4
+      "2026-12-23": 4,
+      "2026-12-25": 0
     }
   }
 ]
